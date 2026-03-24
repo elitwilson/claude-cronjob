@@ -1,0 +1,10 @@
+{
+  "accounts": {
+    "Eli": "your_oauth_token_for_eli",
+    "Charlo": "your_oauth_token_for_charlo"
+  },
+  "schedule": {
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "time": "07:00"
+  }
+}
